@@ -1,10 +1,10 @@
-# ✈️ Customer Voice Dashboard
 
-A simple and interactive visualization tool built with **Python** and **Streamlit** to analyze customer reviews of airlines.  
-The tool performs sentiment analysis (Positive/Negative/Neutral) on textual reviews and provides interactive charts and rankings for quick insights.  
-Live Demo: https://ethereum-wallet-manager.vercel.ap
----
+ # ✈️ Customer Voice Dashboard 
 
+ A simple and interactive visualization tool built with Python and Streamlit to analyze customer reviews of airlines.  
+ The tool performs sentiment analysis (Positive/Negative/Neutral) on textual reviews and provides interactive charts and rankings for quick insights. 
+ Live Demo: https://ethereum-wallet-manager.vercel.app/
+ 
 ## 📌 Features
 - **Data Import**: Load customer reviews from a CSV file.  
 - **Sentiment Analysis**: Automatically classify reviews using TextBlob.  
@@ -57,22 +57,6 @@ The sample CSV file contains columns:
 - `Review` → Customer review text  
 - `Service` → Service rating (1–5)  
 - `Comfort` → Comfort rating (1–5)  
-
----
-
-## 🖼️ Screenshots
-
-### Dashboard Home
-*(Shows the main title and airline filter dropdown)*
-
-### Sentiment Distribution
-*(Pie chart displaying Positive/Negative/Neutral reviews)*
-
-### Service Ranking
-*(Bar chart ranking airlines by average service score)*
-
-### Comfort Ranking
-*(Bar chart ranking airlines by average comfort score)*
 
 ---
 
