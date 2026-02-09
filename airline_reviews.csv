@@ -1,0 +1,81 @@
+Airline,Review,Service,Comfort
+Airline A,"Excellent service and very friendly staff",5,4
+Airline A,"Seats were uncomfortable and food was bad",2,2
+Airline A,"Smooth check-in and helpful crew",4,4
+Airline A,"Flight was delayed and staff were rude",1,2
+Airline A,"Cabin was clean and comfortable",5,5
+Airline A,"Food options were limited and not tasty",2,3
+Airline A,"Crew went above and beyond to assist",5,4
+Airline A,"Entertainment system was outdated",3,2
+Airline A,"Quick boarding and efficient service",4,4
+Airline A,"Seats too narrow for long flights",2,2
+Airline B,"Great and smooth flight, will definitely repeat",4,5
+Airline B,"Long delay and no apology",1,2
+Airline B,"Friendly staff and good food",5,4
+Airline B,"Seats were cramped and uncomfortable",2,2
+Airline B,"Excellent in-flight entertainment",5,5
+Airline B,"Crew ignored passenger requests",1,2
+Airline B,"Affordable ticket and decent service",4,3
+Airline B,"Cabin was noisy and crowded",2,2
+Airline B,"Fast boarding and polite crew",4,4
+Airline B,"Food was cold and tasteless",2,2
+Airline C,"Affordable prices and good service",4,3
+Airline C,"Noisy flight and unhelpful crew",2,1
+Airline C,"Smooth landing and professional pilots",5,4
+Airline C,"Seats were dirty and uncomfortable",1,2
+Airline C,"Crew was attentive and kind",5,5
+Airline C,"Flight was delayed without explanation",1,2
+Airline C,"Good food and clean cabin",4,4
+Airline C,"Entertainment system did not work",2,2
+Airline C,"Quick check-in and boarding",4,3
+Airline C,"Seats too hard for long trips",2,2
+Airline D,"Best flight experience I ever had",5,5
+Airline D,"Seats were tight but service was good",3,2
+Airline D,"Crew was very professional and helpful",5,4
+Airline D,"Food was below average",2,3
+Airline D,"Comfortable seats and quiet cabin",5,5
+Airline D,"Flight was delayed for hours",1,2
+Airline D,"Excellent service and smooth boarding",5,4
+Airline D,"Entertainment system was broken",2,2
+Airline D,"Friendly staff and tasty meals",5,5
+Airline D,"Seats were too small",2,2
+Airline A,"Crew was polite and attentive",5,4
+Airline A,"Flight was noisy and uncomfortable",2,2
+Airline A,"Food was delicious and fresh",5,5
+Airline A,"Seats lacked legroom",2,2
+Airline A,"Smooth boarding and landing",4,4
+Airline A,"Cabin was hot and stuffy",2,2
+Airline A,"Staff were very helpful",5,4
+Airline A,"Entertainment options were limited",3,2
+Airline A,"Quick service and clean cabin",4,4
+Airline A,"Seats were worn out",2,2
+Airline B,"Crew was friendly and helpful",5,4
+Airline B,"Flight was delayed and stressful",1,2
+Airline B,"Food was tasty and fresh",5,5
+Airline B,"Seats were uncomfortable",2,2
+Airline B,"Smooth boarding and polite staff",4,4
+Airline B,"Cabin was dirty and noisy",2,2
+Airline B,"Excellent service overall",5,5
+Airline B,"Entertainment system was outdated",3,2
+Airline B,"Quick check-in and boarding",4,4
+Airline B,"Seats lacked comfort",2,2
+Airline C,"Crew was attentive and polite",5,4
+Airline C,"Flight was delayed and chaotic",1,2
+Airline C,"Food was good and fresh",4,4
+Airline C,"Seats were cramped",2,2
+Airline C,"Smooth landing and quiet cabin",5,5
+Airline C,"Cabin was hot and uncomfortable",2,2
+Airline C,"Excellent service and friendly staff",5,4
+Airline C,"Entertainment system did not work",2,2
+Airline C,"Quick boarding and efficient crew",4,4
+Airline C,"Seats were too narrow",2,2
+Airline D,"Crew was professional and helpful",5,4
+Airline D,"Flight was delayed without reason",1,2
+Airline D,"Food was tasty and fresh",5,5
+Airline D,"Seats were uncomfortable",2,2
+Airline D,"Smooth boarding and polite staff",4,4
+Airline D,"Cabin was noisy and crowded",2,2
+Airline D,"Excellent service overall",5,5
+Airline D,"Entertainment system was outdated",3,2
+Airline D,"Quick check-in and boarding",4,4
+Airline D,"Seats lacked comfort",2,2
