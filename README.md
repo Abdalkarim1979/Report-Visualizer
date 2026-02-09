@@ -4,7 +4,7 @@
  A simple and interactive visualization tool built with Python and Streamlit to analyze customer reviews of airlines.  
  The tool performs sentiment analysis (Positive/Negative/Neutral) on textual reviews and provides interactive charts and rankings for quick insights. 
  
- Live Demo: https://ethereum-wallet-manager.vercel.app/
+
  
 ## 📌 Features
 - **Data Import**: Load customer reviews from a CSV file.  
